@@ -1,5 +1,5 @@
 add_newline = false
-format = '  [](bold #1793D1) $python ([](green) $git_branch $git_status)$directory $character'
+format = '  [](bold #1793D1) $hostname $python ([](green) $git_branch $git_status)$directory $character'
 
 "$schema" = 'https://starship.rs/config-schema.json'
 
@@ -15,7 +15,7 @@ success_symbol = "[>](bold #6E9075) "
 
 [hostname]
 ssh_only = true
-format = "[@$hostname](dimmed green)"
+format = "[$hostname](#1793D1)"
 
 [time]
 disabled = true
